@@ -8,7 +8,7 @@ The three main resources the game uses to make the fancy new parts go are:
 
 Plus one game resource that will make the fancy parts not work:
 
-1. [Waste Heat](Waste Heat)
+1. [Waste Heat](wasteheat)
 
 In addition to these, there are a slew of other resources that can be extracted from the planets and moons in the game and converted into different resources that are useful in various ways:
 
