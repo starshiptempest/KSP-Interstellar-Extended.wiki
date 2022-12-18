@@ -1,0 +1,1 @@
+**Charged Particles** is a catch-all term in the Interstellar mod that basically stands in for a lot of Crazy Physics that we don't need to get into for the purposes of using it as a game resource. Some reactors produce Charged Particles, which can then be used to power other, more powerful reactors or as propellant itself by sending it out through a magnetic nozzle.
