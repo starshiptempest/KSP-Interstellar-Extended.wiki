@@ -1,0 +1,3 @@
+The base game includes a resource called Electric Charge, which is required to power basically everything on your spacecraft that isn't an engine (and sometimes also the engines). This includes (but is not limited to) lights, antennas, science experiments, and wheels/landing gear.
+
+Megajoules is a resource specific to the Interstellar mod but is not different from Electric Charge in any significant way except one: scale. Interstellar adds parts that both produce and require WAY more electric charge than any of the stock game parts and the Megajoules resource is its way of handling that without the game constantly displaying unreadably huge numbers of Electric Charge.
