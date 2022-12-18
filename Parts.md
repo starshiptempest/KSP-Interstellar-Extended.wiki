@@ -1,70 +1,244 @@
 This page is a comprehensive list of all of the parts that can be found in the Interstellar mod and are accessible through the VAB and SPH build interfaces.
 
-## Engines
+# Engines
 
-### Chemical
-* HA-1 Aluminum Hybrid Rocket
-* Deinonchyus 1-D
-* D-T Vista
-* Thermal Ramjet Nozzle
-* Thermal Turbojet
-* Plasma Thruster
-* Solar Sail
+## Chemical
+
+### Rutherford
+
+* Electric Pump
+* Vacuum Optimized
+
+### Aluminum
+
+* Aluminum Hybrid Rocket Engine
+* Aluminum Hybrid Rocket Engine 3/4
+* Aluminum Liquid Metal Injection Engine
+* Aluminum Monopropellant Engine
+* Aluminum Pneumatic Fuel Feed Engine
+
+### Deinonychus 1-D
+
+* Deinonychus 1-D
+
+### Diatomic Metastable Hydrogen Engine
+
+* Diatomic Metastable Hydrogen Engine
+
+### HALBERD
+
+* HALBERD Engine
+
+### Metallic Hydrogen
+
+* GX-820
+* GX-220
+
+## Electric
+
 * ATTILA Thruster
+* Electrodeless Lorentz Force Plasma Thruster
+* Mach Effect Drive
+* Plasma Wakefield Accelerator Engine
+* VX-500 VASIMR Engine
+
+## Nuclear (Fission)
+
+* Damysus Interstellar Nuclear Salt Water Rocket
+* Nuclear Lightbulb Closed Cycle Gas Core Engine
+* Timberwind Rotating Fluidized Bed Reactor Engine
 * CANDLE Traveling Wave Reactor Engine
-* Closed Cycle Gas Core Engine
 * Direct Cycle Nuclear Turbojet
-* Magnetic Nozzle
-* Magneto Inertial Fusion Engine
-* Solid NTR NERVA
-* Thermal Launch Nozzle
-* Tokamak Fusion Engine
+* LANTR
+* Liquid Core Reactor Engine
+* Nuclear Salt Water Rocket Engine
+* Open Cycle Gas Core Engine
 * TORY Nuclear Ramjet Engine
-* VX-500 VASIMR Engine 
 
-## Reactors
+## Fusion
 
-* Pebble Bed Fission Reactor
-* Molten Salt Reactor
-* Dusty Plasma Fission Fragment Reactor
-* Open Cycle Gas Core Reactor
-* Magnetic Confinement Fusion Reactor
-* Magneto Inertial Fusion Reactor
-* IXS Magnetic Confinement Fusion Reactor
-* Antimatter Initiated Fusion Reactor
-* Plasma Beam Core Antimatter Reactor
+* Daedalus Inertial Confinement Fusion Engine
+* Discovery Magnetic Confinement Fusion Rocket
+* Rocinante Kerbstein Fusion Drive
+* Aerospike Z-Pinch Fusion Engine
+* Antimatter Catalyzed Fusion Plasma Engine
+* Bussard Fusion Engine
+* KSPI-E Warpjet SURGE
+* Magneto Inertial Fusion Engine
+* VARIES Antimatter Catalyzed Fusion Drive
+* VISTA Fusion Engine
+* Z-pinch Fusion Engine
+
+## Photon Propulsion
+
+* Aluminum Photon Sail
+* Dialectric Photon Sail
+* Dipole Drive
+* Gold Photon Sail
+* Thin-film Solar Cell Sail
+
+## Thermal Nozzles
+
+* Krusader Thermal Rocket Nozzle
+* Pelican Thermal Turbojet VTOL
+* Phoenix Thermal Aerospike Turbo Ramjet Hybrid
+* Wyvern Thermal Ramjet Nozzle
+* KSPIE SAGE
+* KSPI-E Warpjet SURGE
+* Thermal Turbojet Short
+
+## Magnetic Nozzles
+
+* Radiant Drive Lasere Core Antimatter Engine
+* Antimatter Catalyzed Fusion Plasma Engine
+* Beam Core Antimatter Engine
+* Magnetic Nozzle
+* Plasma Nozzle
+* VARIES Antimatter Catalyzed Fusion Drive
+
+# Electric Power Generators
+
+* Charged Particle Direct Power Converter
+* Magnetohydrodynamic Electric Generator
+* Thermal Electric Effect Generator
+* Thermal Power Generator
+
+# Beamed Power
 
 ## Generators
 
-* Charged Particle Electric Generator
-* Thermal Electric Generator
-* Super Capacitor
+* Diode Laser Array
+* Free Electron Laser (Universal Beam Producer)
+* Gyrotron (Microwave Beam Generator)
 
-## Alcubierre (Warp) Drives
+## Transmitters
 
-* Small
-* Large
-* Foldable
+* Airborne Diode Laser Transmitter
+* Diode Beamed Power Laser
+* Double Pivoted Infrared Mirror
+* Double Pivoted Light Mirror
+* DT-L-IR-1 Laser Beam Transmitter
+* IXS Laser
+* Microwave Transducer DT-MW-TD-32x
+* Multi Bandwidth Dish Transceiver (Large)
+* Multi Bandwidth Dish Transceiver (Medium)
+* Multi Bandwidth Dish Transceiver (Shielded)
+* Oversized Microwave Dish Transceiver
+* Oversized Microwave Dish Transceiver Head
+* Shielded Multi Wavelength Diode Laser Transmitter
+* X-Ray Free Electron Laser Transmitter
 
-## Resource
+## Receivers
 
-### Detection
+### Thermal Power Receivers
+
+* Ablative Laser Nozzle
+* Inline Solar Beamed Power Dish
+* Inline Thermal Receiver Mk 1
+* Inline Thermal Receiver Mk1 1.5x
+* Inline Thermal Receiver Mk 1 2x
+* Oversized Aluminum Thermal Dish Receiver (Head)
+* Oversized Aluminum Thermal Dish Receiver (Inline)
+* Thermal Receiver Umbrella Radiator
+* Thermal Solar Beamed Power Dish
+* Wrapped Inline Thermal Receiver
+
+### Photovoltaic Power Receivers
+
+* Blanket Photovoltaic Solar Power Receiver
+* Blanket Photovoltaic Ultraviolet Power Receiver
+* Blanket Thermophotovoltaic Receiver
+* Circular Solar Photovoltaic Receiver
+* Circular Thermophotovoltaic Receivers
+* Circular Ultraviolet Photovoltaic Receiver
+* Deployable Thermophotovoltaic Receiver
+* Double Pivoted Photovoltaic X-Ray Receiver
+* Double Pivoted Thermophotovoltaic Receiver
+* Dual Mode Thermal Spherical Receiver
+* Photovoltaic X-Ray Receiver (Deployable)
+* Triangle Solar Panel
+
+### Rectenna Power Receivers
+
+* Blanket Rectenna Receiver
+* Circular Rectenna Receiver
+* Double Pivoting Phased Array Transceiver
+* Microwave Transducer DT-MW-TD-32x
+* Multi Bandwidth Dish Transceiver (Large)
+* Multi Bandwidth Dish Transceiver (Medium)
+* Multi Bandwidth Dish Transceiver (Shielded)
+* Oversized Microwave Dish Transceiver
+* Oversized Microwave Dish Transceiver Head
+* Phased Array (Radial)
+* Phased Array Transceiver (Deployable)
+* Phased Array Transceiver (Inline)
+* Phased Array Transceiver (Sphere)
+* Phased Array Transceiver (Top)
+
+### Phased Array Transceiver
+
+* Double Pivoting Phased Array Transceiver
+* Inline Wrapped Phased Array
+* Phased Array (Radial)
+* Phrased Array Transceiver (Deployable)
+* Phased Array Transceiver (Inline)
+* Phased Array Transceiver (Sphere)
+* Phased Array Transceiver (Top)
+
+# ISRU (In Situ Resource Utilization)
+
+* Hellforge Metallic Hydrogen Anvil
+* All In One ISRU Refinery
+* Antimatter Collector
+* Atmospheric Particle Scoop
+* Cyclotron Antiproton Factory
+* Cyclotron Particle Accelerator
+* Cyclotron Positron Factory
+* Deployable Antimatter Collector
+* Diamagnetic Antimatter Container
+* Fixed Antimatter Collector
+* Hex Module ISRU Converter
+* Hex Module ISRU Electrolyzer
+* Hex Module ISRU Processor
+* Hex Module ISRU Refrigerator
+* ISRU Aluminum LOX Fabricator
+* ISRU Converter
+* ISRU Electrolyzer
+* ISRU Nuclear Fuel Processor
+* ISRU Nuclear Salt Water Mixer
+* ISRU Processor
+* ISRU Processor Large
+* ISRU Refrigerator
+* IXS Antimatter Collector
+* IXS Atmosphere Scoop
+* Kerbstein Drive Support Command Adapter
+* Large Deployable Universal Mining Auger
+* Magnetic Scoop
+* Particle Accelerator Centrifuge Ring
+* Radial Atmospheric Scoop
+* Regolith Drill
+* Universal Drill
+
+# Science Experiments and Modules
+
+## Experiments and Resource Detection
+
+* Surface Sample Collection Drill
+* IR Telescope
 * Dual Technique Magnetometer
 * Gamma Ray Spectrometer
-* Liquid Gas Chromatograph Spectrometer
-* Gas Chromatograph Spectrometer
+* Gas Chromatograph Mass Spectrometer
+* Liquid Chromatograph Mass Spectrometer
 
-### Gathering
-* Antimatter Collector
-* Atmospheric Scoop
-* ISRU Refinery
+## Laboratory Modules
 
-### Storage
-* Antimatter Tanks
-* Cryostat Tanks
-
-## Science Experiments
-
-* IR Telescope
-* Computer Core
+* Advanced Mobile Processing Lab
 * Science Laboratory
+* IXS Mobile Science Laboratory
+
+# Alcubierre (Warp) Drives
+
+* Light
+* Heavy
+* Folding
+ 
