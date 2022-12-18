@@ -4,15 +4,15 @@ Reactors create power by taking some form of energy, turning it into heat, and t
 
 ## Fission
 
-Fission works by cracking an atom open slightly and scooping up some of the E=MC2 that slips out. Fission works by taking an atom, cracking it open slightly, and scooping up the energy that slips out.   
+Fission works by cracking an atom open slightly and scooping up some of the E=MC2 that slips out.
 
 ## Fusion
 
-Fusion works by taking two atoms and squishing them together hard enough until they turn into a third atom of something else.
+Fusion works by taking two atoms and squishing them together hard enough until they turn into a third atom of something else, then scooping up some of the E=MC2 that's left over.
 
 ## Antimatter
 
-Antimatter works by taking one atom of regular matter and one atom of its evil twin and making them kiss, at which point they annihilate each other completely and convert all of their mass into energy.
+Antimatter works by taking one atom of regular matter and one atom of its evil twin and making them kiss, at which point they completely E=MC2 each other into pure energy.
 
 ## Quantum Singularity
 
@@ -20,4 +20,4 @@ And a quantum singularity works by creating a miniature artificial black hole, u
 
 ## Generators
 
-Related to reactors are generators. Even though reactors create power, that power still has to be converted into electricity to run things like computers, lights, science experiments, etc. which is what generators do. In Interstellar, some reactor parts and engines have generators built in while others don’t.
+Related to reactors are generators. Even though reactors create power, that power is really just heat (fancy term - "thermal"). That heat still has to be converted into a bunch of electrons (fancy term - "electricity") to run things like computers, lights, science experiments, etc. which is what generators do. In Interstellar, some reactor parts and engines have generators built in while others don’t.
