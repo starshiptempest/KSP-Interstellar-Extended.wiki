@@ -2,7 +2,7 @@ The Interstellar Mod adds a lot of new and different resources to the game, whic
 
 The four main resources that the Interstellar mod uses to make its fancy parts go:
 
-1. [Thermal Power] (thermalpower)
+1. [Thermal Power](thermalpower)
 2. [Megajoules](megajoules)
 3. [Charged Particles](chargedparticles)
 4. [Antimatter](antimatter)
