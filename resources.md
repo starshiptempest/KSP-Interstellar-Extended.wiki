@@ -31,10 +31,10 @@ Resources that can be used with an engine to make a spaceship go
 
 ## Other
 
-1. [Liquid Helium](Liquid Helium): A resource needed to keep certain scientific instruments cool.
+1. [Liquid Helium](liquidhelium): A resource needed to keep certain scientific instruments cool.
 2. [Actinides](actinides): The nasty byproduct of fission reactors that builds up in those reactors over time.
-3. [Depleted Fuels](Depleted Fuels): 
-4. [Exotic Matter](Exotic Matter): A catch all term for Crazy Physics stuff that the Alcubierre Drive (non-fancy term - "warp drive") needs to work.
-5. [Thermal Power](Thermal Power): The in-game resource that reactor parts actually spit out.
-7. [Ammonia](Ammonia): A supplemental resource that can be combined with UF4 to improve the performance of particle bed fission reactors.
-8. [Water](Water): For the Interstellar mod specifically, Water is an intermediary resource that's used in the course of converting other resources into other-other resources. Of course, if you're also playing with a life support mod, it might come in handy there too.
+3. [Depleted Fuels](depletedfuels): 
+4. [Exotic Matter](exoticmatter): A catch all term for Crazy Physics stuff that the Alcubierre Drive (non-fancy term - "warp drive") needs to work.
+5. [Thermal Power](thermalpower): The in-game resource that reactor parts actually spit out.
+7. [Ammonia](ammonia): A supplemental resource that can be combined with UF4 to improve the performance of particle bed fission reactors.
+8. [Water](water): For the Interstellar mod specifically, Water is an intermediary resource that's used in the course of converting other resources into other-other resources. Of course, if you're also playing with a life support mod, it might come in handy there too.
