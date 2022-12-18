@@ -14,10 +14,10 @@ Fusion works by taking two atoms and squishing them together hard enough until t
 
 Antimatter works by taking one atom of regular matter and one atom of its evil twin and making them kiss, at which point they annihilate each other completely and convert all of their mass into energy.
 
-## Generators
-
-Related to reactors are generators. Even though reactors create power, that power still has to be converted into electricity to run things like computers, lights, science experiments, etc. which is what generators do. In Interstellar, some reactor parts and engines have generators built in while others don’t.
-
 ## Quantum Singularity
 
 And a quantum singularity works by creating a miniature artificial black hole, using it to accelerate particles close to the speed of light and — honestly I’m not sure. We’re into some real wacky Tomorrowland territory at this point. But it creates a ton of power.
+
+## Generators
+
+Related to reactors are generators. Even though reactors create power, that power still has to be converted into electricity to run things like computers, lights, science experiments, etc. which is what generators do. In Interstellar, some reactor parts and engines have generators built in while others don’t.
