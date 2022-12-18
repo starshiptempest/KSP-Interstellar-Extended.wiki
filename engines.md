@@ -16,7 +16,7 @@ Engines in the base game and Interstellar mod come in five chief flavors: chemic
 
 ## Chemical
 
-Chemical is what we think of as conventional rockets and it’s basically everything you see in real life today, from your off the shelf model rocket to Mercury, Gemini, Apollo, the Space Shuttle, Dragon, Starship, and Artemis. As well as 99% of the stock Kerbal game. 
+Chemical is what we think of as conventional rockets and it’s basically everything you see in real life today, from your off the shelf model rocket to Mercury to Artemis as well as 99% of the stock Kerbal game. 
 
 In a chemical rocket, you’re taking two atoms of different elements (usually some form of hydrogen and oxygen) and making them kiss. When they do, they jumble themselves up according to fancy chemistry rules, which, if they’re the right kind of stuff, means they also heat up in the process. The same atoms jumbled up in a different order plus some heat jump out the rocket nozzle at the back and push the craft forward.
 
