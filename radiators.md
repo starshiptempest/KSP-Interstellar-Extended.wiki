@@ -1,0 +1,3 @@
+# Radiators
+
+No reactor converts all of its energy to work with 100% perfect efficiency and there will always be some amount of waste heat created as a byproduct. This basic dynamic exists in the stock game but gets ratcheted up to eleven in Interstellar. The bigger the reactor and the more power generated, the more waste heat there is to deal with and reactors in Interstellar generate A LOT of power. So there are corresponding parts (fancy term — radiators) to deal with that waste heat. All radiators are doing is taking that excess heat and giving it a way to get away from your spacecraft in a timely and efficient manner, so that it doesn’t overheat and all the delicate and expensive bits don’t melt in the process (including the people).
