@@ -16,7 +16,7 @@ Antimatter works by taking one atom of regular matter and one atom of its evil t
 
 ## Quantum Singularity
 
-And a quantum singularity works by creating a miniature artificial black hole, using it to accelerate particles close to the speed of light and — honestly I’m not sure. We’re into some real wacky Tomorrowland territory at this point. But it creates a ton of power.
+And a quantum singularity works by creating a miniature artificial black hole, using it to accelerate particles close to the speed of light and — honestly I’m not sure. We’re into some real wacky Tomorrowland territory at this point. But in the Interstellar mod at least, the quantum singularity reactor creates A LOT of power.
 
 ## Generators
 
