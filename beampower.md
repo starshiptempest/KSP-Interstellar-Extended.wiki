@@ -9,3 +9,18 @@ Reactor/Power Generator: The bad news is the power still has to come from somewh
 Beam Generator: The beam generator will convert the raw power into microwaves and then beam them across space to wherever the receiver unit is.
 
 Beam Receiver: The aforementioned catcher’s mitt that catches the power. That power can then go into a thermal nozzle and heat up a bunch of propellant or go through a generator and get turned into electricity.
+
+# Basics
+
+## Pieces
+
+### Generators
+### Transmitters
+### Receivers
+
+## Wavelengths
+
+### Infrared
+### Ultraviolet
+### Microwave
+### Visible
