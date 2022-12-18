@@ -132,7 +132,7 @@ This page is a comprehensive list of all of the parts that can be found in the I
 
 ### Thermal Power Receivers
 
-* Ablative Laser Nozzle
+* [Ablative Laser Nozzle](Ablative Laser Nozzle)
 * Inline Solar Beamed Power Dish
 * Inline Thermal Receiver Mk 1
 * Inline Thermal Receiver Mk1 1.5x
