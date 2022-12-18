@@ -1,10 +1,11 @@
 The Interstellar Mod adds a lot of new and different resources to the game, which are required to make the many different fancy parts work.
 
-The three main resources the game uses to make the fancy new parts go are:
+The four main resources that the Interstellar mod uses to make its fancy parts go:
 
-1. [Megajoules](megajoules)
-2. [Charged Particles](chargedparticles)
-3. [Antimatter](antimatter)
+1. [Thermal Power] (thermalpower)
+2. [Megajoules](megajoules)
+3. [Charged Particles](chargedparticles)
+4. [Antimatter](antimatter)
 
 Plus one game resource that will make the fancy parts not work:
 
