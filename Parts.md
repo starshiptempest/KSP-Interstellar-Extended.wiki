@@ -48,23 +48,23 @@ This page is a comprehensive list of all of the parts that can be found in the I
 
 ## Resource
 
-* Detection
-** Dual Technique Magnetometer
-** Gamma Ray Spectrometer
-** Liquid Gas Chromatograph Spectrometer
-** Gas Chromatograph Spectrometer
+### Detection
+* Dual Technique Magnetometer
+* Gamma Ray Spectrometer
+* Liquid Gas Chromatograph Spectrometer
+* Gas Chromatograph Spectrometer
 
-* Gathering
-** Antimatter Collector
-** Atmospheric Scoop
-** ISRU Refinery
+### Gathering
+* Antimatter Collector
+* Atmospheric Scoop
+* ISRU Refinery
 
-* Storage
-** Antimatter Tanks
-** Cryostat Tanks
+### Storage
+* Antimatter Tanks
+* Cryostat Tanks
 
 ## Science Experiments
 
-*IR Telescope
-*Computer Core
-*Science Laboratory
+* IR Telescope
+* Computer Core
+* Science Laboratory
