@@ -2,8 +2,8 @@ This page is a comprehensive list of all of the parts that can be found in the I
 
 ## Engines
 
-*Chemical
-** HA-1 Aluminum Hybrid Rocket
+### Chemical
+* HA-1 Aluminum Hybrid Rocket
 * Deinonchyus 1-D
 * D-T Vista
 * Thermal Ramjet Nozzle
