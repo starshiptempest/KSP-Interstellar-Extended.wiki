@@ -2,29 +2,28 @@ The Interstellar mod adds a number of new and different fuels and propellants th
 
 # List of Propellants
 
-## Chemical
+## Thermal and Electric
 
 * Hydrazine
 * Water
-* Liquid Fuel and Oxidizer
 * Liquid Fuel
 * Liquid Nitrogen
-* Methalox
 * Methane
 * Kerosine
 * Ammonia
 * Lithium Hydrate
-* Diborane
-* Hydrolox
-* Liquid CO2
-* Helium
-* Hydrogen
 * Liquid CO
+* Liquid CO2
+* Hydrogen
+
+## Thermal
+
+* Liquid Fuel and Oxidizer
+* Methalox
+* Hydrolox
 
 ## Electric
 
-* Methane
-* Hydrazine
 * HTP
 * Caesium
 * Xenon Gas
