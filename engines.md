@@ -8,7 +8,9 @@ You take some stuff (the fancy term is “propellant”), heat it up, and push i
 
 There are two key things to remember when considering rocket engine performance: TWR and ISP.
 
-TWR stands for Thrust to Weight Ratio and I(sub SP) for Specific Impulse (but just say ISP or the other rocket nerds will look at you funny). You can think of these as simply the engine’s power and its efficiency. The higher the TWR, the more powerful it is. Higher the ISP, the more efficient it is. And like most things, you usually trade better values in one for worse values in the other. Some engines are very powerful but very inefficient. Some are very efficient but not very powerful and they all fall somewhere along a great big spectrum. The neat thing about Interstellar is that once you are far enough along in the tech tree, you start to unlock parts that have really crazy numbers for both — numbers that are simply WAY WAY beyond anything we can design today.
+TWR stands for Thrust to Weight Ratio and I(sub SP) for Specific Impulse (but just say ISP or the other rocket nerds will look at you funny). Thrust is how much stuff the nozzle is pushing out, ISP is how fast the stuff is going when it comes out. You can think of these simply as power and efficiency. The higher the TWR, the more powerful it is, the more it can change how fast you're going in a given amount of time. Higher the ISP, the more efficient it is, the more you can change how fast you're going with a given amount of fuel. 
+
+And like most things, you usually trade better values in one for worse values in the other. Some engines are very powerful but very inefficient. Some are very efficient but not very powerful and they all fall somewhere along a great big spectrum. The neat thing about Interstellar is that once you are far enough along in the tech tree, you start to unlock parts that have really crazy numbers for both — numbers that are simply WAY WAY beyond anything we can design today.
 
 # The Five Kinds of Engines
 
