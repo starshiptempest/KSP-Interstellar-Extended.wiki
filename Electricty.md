@@ -1,1 +1,3 @@
 **Electricity** is a resource in the stock game required to power antennas, science experiments, wheels and landing gear, and many other functions.
+
+The base game includes Electricity as a resource, abbreviated as EC (for "Electric Charge"). The Interstellar mod adds the [Megajoules](Megajoules) resource to serve as a resource for parts that produce and consume much larger quantities of electricity.
