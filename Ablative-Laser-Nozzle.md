@@ -1,4 +1,4 @@
-The Ablative Laser Nozzle is (sort of?) an engine that works by burning shedding pieces of itself.
+The Ablative Laser Nozzle is (sort of?) an engine that works by shedding pieces of itself. The shedding process has to be started by an external laser, but once started it will continue until its fuel is exhausted, not unlike a [solid rocket booster](Solid-Rocket-Booster).
 
 # How to Use
 
