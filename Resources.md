@@ -28,7 +28,7 @@ Resources that can be used with an engine to make a spaceship go
 4. [Uranium Tetraflouride (UF4)](UF4): An alternative fuel for certain fission reactors.
 5. [Thorium Tetraflouride (ThF4)](ThF4): An alternative fuel for powering certain fission reactors.
 6. [Uranium Nitride](Uranium-Nitride): A type of fuel needed for particle bed fission reactors.
-7. [Aluminum](Aluminum): The propellant for [Aluminum Hybrid Rockets](Aluminum Hybrid Rockets).
+7. [Aluminum](Aluminum): The propellant for [Aluminum Hybrid Rockets](Aluminum-Hybrid-Rockets).
 
 ## Other
 
