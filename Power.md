@@ -20,4 +20,4 @@ And a quantum singularity works by creating a miniature artificial black hole, u
 
 ## Generators
 
-Related to reactors are generators. Even though reactors create power, that power is really just heat (fancy term - "thermal"). That heat still has to be converted into a bunch of electrons (fancy term - "electricity") to run things like computers, lights, science experiments, etc. which is what generators do. In Interstellar, some reactor parts and engines have generators built in while others don’t.
+Related to reactors are [generators](Generators). Even though reactors create power, that power is really just heat (fancy term - "[thermal](Thermal Power)"). That heat still has to be converted into a bunch of electrons (fancy term - "[electricty](Electricity)") to run things like computers, lights, science experiments, etc. which is what generators do. In Interstellar, some reactor parts and engines have generators built in while others don’t.
