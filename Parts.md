@@ -6,8 +6,8 @@ This page is a comprehensive list of all of the parts that can be found in the I
 
 ### Rutherford
 
-* Electric Pump
-* Vacuum Optimized
+* [Electric Pump](Rutherford-Electric-Pump)
+* [Vacuum Optimized](Rutherford-Vacuum-Optimized)
 
 ### Aluminum
 
@@ -36,38 +36,44 @@ This page is a comprehensive list of all of the parts that can be found in the I
 
 ## Electric
 
+* IX-6315 Dawn Ion Thruster
 * ATTILA Thruster
 * Electrodeless Lorentz Force Plasma Thruster
-* Mach Effect Drive
-* Plasma Wakefield Accelerator Engine
+* Plasma Nozzle
 * VX-500 VASIMR Engine
+* Radial VASIMR Engine
+* Magnetic Nozzle
+* Plasma Wakefield Accelerator Engine
+* Mach Effect Drive
 
 ## Nuclear (Fission)
 
-* Damysus Interstellar Nuclear Salt Water Rocket
-* Nuclear Lightbulb Closed Cycle Gas Core Engine
-* Timberwind Rotating Fluidized Bed Reactor Engine
-* CANDLE Traveling Wave Reactor Engine
-* Direct Cycle Nuclear Turbojet
-* LANTR
-* Liquid Core Reactor Engine
-* Nuclear Salt Water Rocket Engine
-* Open Cycle Gas Core Engine
+* NERVA
 * TORY Nuclear Ramjet Engine
+* CANDLE Traveling Wave Reactor Engine
+* LANTR
+* Direct Cycle Nuclear Turbojet
+* Liquid Core Reactor Engine
+* Timberwind
+* Open Cycle Gas Core Engine
+* "Nuclear Lightbulb" Closed Cycle Gas Core Engine
+* Nuclear Salt Water Reactor Engine
+* Mini-mag Orion
+* Damysus Interstellar Nuclear Salt Water Rocket Engine
 
 ## Fusion
 
-* Daedalus Inertial Confinement Fusion Engine
-* Discovery Magnetic Confinement Fusion Rocket
-* Rocinante Kerbstein Fusion Drive
-* Aerospike Z-Pinch Fusion Engine
-* Antimatter Catalyzed Fusion Plasma Engine
-* Bussard Fusion Engine
-* KSPI-E Warpjet SURGE
 * Magneto Inertial Fusion Engine
-* VARIES Antimatter Catalyzed Fusion Drive
+* Discovery Magnetic Confinement Fusion Rocket
 * VISTA Fusion Engine
+* Daedalus Inertial Confinement Fusion Engine
 * Z-pinch Fusion Engine
+* KSPI-E Warpjet SURGE
+* VARIES Antimatter Catalyzed Fusion Drive
+* Antimatter Catalyzed Fusion Plasma Engine
+* Aerospike Z-Pinch Fusion Engine
+* Bussard Fusion Engine
+* Rocinante Kerbstein Fusion Drive
 
 ## Photon Propulsion
 
