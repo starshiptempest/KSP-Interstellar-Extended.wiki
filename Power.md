@@ -1,6 +1,6 @@
 # ELI5
 
-Reactors create power by taking some form of energy, turning it into heat, and turning that heat into work. In Interstellar, reactors come in four chief flavors: fission, fusion, antimatter, and quantum singularity.
+[Reactors](Reactors) create power by taking some form of energy, turning it into heat, and turning that heat into work. In Interstellar, reactors come in four chief flavors: [fission](Fission), [fusion](Fusion), [antimatter](Antimatter), and [quantum singularity](Quantum-Singularity).
 
 ## Fission
 
