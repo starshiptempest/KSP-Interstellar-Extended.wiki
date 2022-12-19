@@ -1,0 +1,1 @@
+A **rectenna* is a special type of receiving antenna that converts beam power into electricity.
