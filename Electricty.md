@@ -1,0 +1,1 @@
+**Electricity** is a resource in the stock game required to power antennas, science experiments, wheels and landing gear, and many other functions.
