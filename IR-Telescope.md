@@ -12,7 +12,7 @@ The **IR Telescope** (**I**nfra**R**ed Telescope) is a science gathering part ca
 
 ### Requirements
 
-* The craft must include a [science laboratory](Science-Laboratory) or computer core part.
+* The craft must include a [science laboratory](Science-Laboratory) or [computer core](Computer-Core) part.
 * The orbital altitude must be at least 7500 Gm above Kerbol (the sun).
 * The orbital eccentricity must be approximately 1
 * The orbital inclination must be approximately 0 degrees.
