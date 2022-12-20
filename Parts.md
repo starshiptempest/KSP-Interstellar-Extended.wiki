@@ -102,6 +102,30 @@ This page is a comprehensive list of all of the parts that can be found in the I
 * Plasma Nozzle
 * VARIES Antimatter Catalyzed Fusion Drive
 
+# Reactors
+
+## Fission
+
+* Pebble Bed Reactor
+* Molten Salt Reactor
+* Dusty Plasma Fission Fragment Reactor
+* Open Cycle Gas Core Reactor
+
+## Fusion
+
+* Magnetic Confinement Fusion Reactor
+* Magneto Inertial Fusion Reactor
+* IXS Magnetic Confinement Fusion Reactor
+* Antimatter Initiated Fusion Reactor
+
+## Antimatter
+
+* Plasma Beam Core Antimatter Reactor
+
+## Quantum Singularity
+
+* Quantum Singularity Reactor
+
 # Electric Power Generators
 
 * Charged Particle Direct Power Converter
