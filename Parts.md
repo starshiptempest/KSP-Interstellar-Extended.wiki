@@ -11,11 +11,11 @@ This page is a comprehensive list of all of the parts that can be found in the I
 
 ### Aluminum
 
-* Aluminum Hybrid Rocket Engine
-* Aluminum Hybrid Rocket Engine 3/4
-* Aluminum Liquid Metal Injection Engine
-* Aluminum Monopropellant Engine
-* Aluminum Pneumatic Fuel Feed Engine
+* [Aluminum Hybrid Rocket Engine](Aluminum-Hybrid-Rocket-Engine)
+* [Aluminum Hybrid Rocket Engine 3/4](Aluminum-Hybrid-Rocket-Engine-3/4)
+* [Aluminum Liquid Metal Injection Engine](Aluminum-Liquid-Metal-Injection-Engine)
+* [Aluminum Monopropellant Engine](Aluminum-Monopropellant-Engine)
+* [Aluminum Pneumatic Fuel Feed Engine](Aluminum-Pneumatic-Fuel-Feed-Engine)
 
 ### Deinonychus 1-D
 
