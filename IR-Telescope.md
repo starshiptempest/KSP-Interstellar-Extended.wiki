@@ -4,6 +4,10 @@ The **IR Telescope** (**I**nfra**R**ed Telescope) is a science gathering part ca
 
 2. _Direct Planetary Observation_ uses the sun's gravitational focusing lens to directly observe planets in nearby solar systems.
 
+## How to Conduct Deep Field Survey
+
+* Place the telescope in a stable orbit around Kerbin.
+
 ## How to Conduct Direct Planetary Observation
 
 ### Requirements
