@@ -23,4 +23,4 @@
 
 ## Quantum Singularity
 
-* Quantum Singularity
+* [Quantum Singularity](Quantum-Singularity)
