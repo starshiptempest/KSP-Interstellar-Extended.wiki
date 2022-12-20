@@ -1,6 +1,6 @@
 Some engines need to be attached to other reactor parts in order to function. Others however can be used without and are considered "standalone" engines:
 
-## Regular
+## Chemical
 
 * Deinonychus 1-D
 * HA-1 Aluminum Hybrid
