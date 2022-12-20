@@ -1,0 +1,1 @@
+The **Magnetic Nozzle** is an engine nozzle that uses magnetic fields to expel [charged particles](Charged-Particles) as a means of propulsion.
