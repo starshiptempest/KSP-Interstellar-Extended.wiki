@@ -18,7 +18,7 @@ Suffice it to say, some reactors produce a resource called Charged Particles, wh
 
 ### Engines
 
-* Magnetic Nozzle
+* [Magnetic Nozzle](Magnetic-Nozzle)
 
 ### Generators
 
