@@ -254,7 +254,7 @@ This page is a comprehensive list of all of the parts that can be found in the I
 ## Experiments and Resource Detection
 
 * Surface Sample Collection Drill
-* IR Telescope
+* [IR Telescope](IR-Telescope)
 * Dual Technique Magnetometer
 * Gamma Ray Spectrometer
 * Gas Chromatograph Mass Spectrometer
@@ -262,13 +262,13 @@ This page is a comprehensive list of all of the parts that can be found in the I
 
 ## Laboratory Modules
 
-* Advanced Mobile Processing Lab
-* Science Laboratory
-* IXS Mobile Science Laboratory
+* [Advanced Mobile Processing Lab](Advanced-Mobile-Processing-Lab)
+* [Science Laboratory](Science-Laboratory)
+* [IXS Mobile Science Laboratory](IXS-Mobile-Science-Laboratory)
 
 # Alcubierre (Warp) Drives
 
-* Light
-* Heavy
-* Folding
+* [Alcubierre Drive (Light)](Alcubierre-Drive-(Light))
+* [Alcubierre Drive (Heavy)](Alcubierre-Drive-(Heavy))
+* [Alcubierre Drive (Folding)](Alcubierre-Drive-(Folding))
  
