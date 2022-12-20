@@ -17,7 +17,9 @@ In career mode, kerbals can level up in experience by occupying the laboratory, 
 
 ## Centrifuge Deuterium
 
-The laboratory can generate the resource deuterium.
+The laboratory can generate the resource deuterium. The laboratory must be splashed down in an ocean, at which point the "Activate Centrifuge" option will appear.
+
+This function requires 43.5MW of power and produces 0.5 units of [deuterium](Deuterium) per hour.
 
 ## Reprocess Nuclear Fuel
 
@@ -25,7 +27,9 @@ The laboratory can take depleted nuclear fuel and reprocess it so that it can be
 
 ## Create Antimatter
 
-The laboratory can produce small quantities of antimatter.
+The laboratory can produce small quantities of antimatter. The amount of antimatter it generates depends on the amount of power provided to the lab, with the maximum being 5 gigawatts producing 24 milligrams per day.
+
+The laboratory does not need to be the focused vessel to generate antimatter and will continue to generate the resource "in the background" as long it's receiving the necessary power.
 
 ## IR Telescope Command Module
 
