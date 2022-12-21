@@ -13,7 +13,7 @@ There are two basic ways of getting antimatter to use as fuel in antimatter reac
 
 ## Collecting
 
-In real life, antimatter needs magnetic fields to keep it separated from regular matter. Interstellar adds small quantities of antimatter in places where these fields would exist in real life, namely in the magnetic fields that are created by planets and stars.
+In real life, antimatter needs magnetic fields to keep it separated from regular matter. Interstellar adds small quantities of antimatter in places where these fields would exist in real life, namely in the magnetic fields that are created by planets and stars. The stronger the magnetic field (which is a function of how large the body is and how fast it rotates), the more antimatter particles will be available within its vicinity. The optimal place for collecting antimatter in the Kerbol system is in the orbit of Jool.
 
 ## Making
 
