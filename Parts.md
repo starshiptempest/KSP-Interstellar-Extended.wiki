@@ -48,10 +48,10 @@ This page is a comprehensive list of all of the parts that can be found in the I
 
 ## Nuclear (Fission)
 
-* NERVA
+* [NERVA](NERVA)
 * TORY Nuclear Ramjet Engine
 * CANDLE Traveling Wave Reactor Engine
-* LANTR
+* [LANTR](LANTR)
 * Direct Cycle Nuclear Turbojet
 * Liquid Core Reactor Engine
 * Timberwind
