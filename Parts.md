@@ -271,4 +271,102 @@ This page is a comprehensive list of all of the parts that can be found in the I
 * [Alcubierre Drive (Light)](Alcubierre-Drive-(Light))
 * [Alcubierre Drive (Heavy)](Alcubierre-Drive-(Heavy))
 * [Alcubierre Drive (Folding)](Alcubierre-Drive-(Folding))
- 
+
+# Command and Control
+
+## Command
+
+* Command Center Dome
+* Computer Core
+* Deployable Solar Shield
+* iHAL
+* iHAL Scanner Probe
+* IXS Command Probe
+* Kerbstein Drive Support Command Adapter
+* Truss Command Pod
+
+## Control and RCS
+
+* 4-way Corner Resistojet RCS
+* 5-way Corner Resistojet RCS
+* 5-way Retractable Resistojet RCS
+* Arcjet RCS Service Tank
+* Cross Arcjet RCS
+* Heavy 5-way RCS Block
+* Inline Arcjet RCS
+* Inline Arcjet RCS (passable)
+* Inline Arcjet RCS Fuel Tank SM-500
+* Mach Effect Drive
+* Mounted Arcjet RCS 90
+* Mounted Arcjet RCS 45
+* Mounted Perpendicular Arcjet RCS
+* Omnidirectional Vernier RCS Thruster System
+* Retractable Resistojet RCS Curved
+
+# Coupling
+
+## Orbital Assembly Docking Ports
+
+* Orbital Assembly Docking Port 1.25m
+* Orbital Assembly Docking Port 10m
+* Orbital Assembly Docking Port 15m
+* Orbital Assembly Docking Port 2.5m
+* Orbital Assembly Docking Port 20m
+* Orbital Assembly Docking Port 3.75m
+* Orbital Assembly Docking Port 5m
+
+## Streamlined Shielded
+
+* Streamlined Shielded Port 0.625m
+* Streamlined Shielded Port 1.25m
+* Streamlined Shielded Port 2.5m
+* Streamlined Shielded Port 3.75m
+
+## Other
+
+* Radial Attachment Decoupler
+* Truss Docking Node
+
+# Structural Parts
+
+## Trusses
+
+### Cubic Trusses
+
+* Cubic Truss 0.5m
+* Cubic Truss 10m
+* Cubic Truss 1m
+* Cubic Truss 20m
+* Cubic Truss 2m
+* Cubic Truss 3m
+* Cubic Truss 5m
+* Cubic Truss Hub
+* Cubic Truss Adapter (Large)
+* Cubic Truss Adapter (Long)
+* Cubic Truss Adapter (Short)
+
+### Truss
+
+* Truss x1
+* Truss x2
+* Truss x3
+* Truss x5
+* Truss x8
+* Truss x13
+* Truss x21
+
+## Rectilinear 
+
+* Rectilinear Rover Adaptor
+* Rectilinear Rover Adaptor Gas
+* Rectilinear Rover Adaptor Liquid
+* Rectilinear Rover Adaptor Super
+
+## Other
+
+* Heatshield Radiator
+* Hex Core Passible Tube
+* Hexagonal Structure
+* Radial Mount
+* Structural Disk
+* Toroidal Hub
