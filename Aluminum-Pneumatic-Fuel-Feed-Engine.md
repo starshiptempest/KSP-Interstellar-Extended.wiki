@@ -1,0 +1,1 @@
+The **Aluminum Pneumatic Fuel Feed Engine** is a variant of the [Aluminum Hybrid Rocket Engine](Aluminum-Hybrid-Rocket-Engine) that injects the solid [aluminum](Aluminum) fuel into the nozzle with a pneumatic injection system where it then reacts with [liquid oxygen](Liquid-Oxygen).
