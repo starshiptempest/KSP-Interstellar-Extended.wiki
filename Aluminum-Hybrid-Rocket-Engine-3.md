@@ -1,0 +1,3 @@
+The **Aluminum Hybrid Rocket Engine 3/4** is a slightly shorter version of the [Aluminum Hybrid Rocket Engine](Aluminum-Hybrid-Rocket-Engine). Hybrid rocket engines are a hybrid of liquid and solid fueled rocket engines, using solid fuel but a liquid oxidizer. A hybrid rocket provides performance somewhere between conventional solid and liquid fueled rockets. Unlike solid fueled rockets, hybrid engines can be shut down.
+
+The component fuels of [aluminum](Aluminum) and [oxygen](Oxidizer) are fairly common and can be easily extracted from the [regolith](Regolith) of other worlds.
