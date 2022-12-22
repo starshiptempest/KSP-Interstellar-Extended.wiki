@@ -1,0 +1,3 @@
+**Liquid Methane** is a resource used as a [propellant](Propellant) in the Interstellar Extended mod. The advantage of using liquid methane as a propellant is that it can be easily produced on planets with atmospheres rich in [Carbon Dioxide](Carbon-Dioxide), including [Duna](Duna) and [Eve](Eve).
+
+To produce liquid methane, use the Sabatier option in the menu of any [ISRU](ISRU) part capable of the Sabatier process.
