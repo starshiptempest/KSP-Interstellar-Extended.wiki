@@ -50,7 +50,7 @@ This page is a comprehensive list of all of the parts that can be found in the I
 
 * [NERVA](NERVA)
 * TORY Nuclear Ramjet Engine
-* CANDLE Traveling Wave Reactor Engine
+* [CANDLE Traveling Wave Reactor Engine](CANDLE)
 * [LANTR](LANTR)
 * Direct Cycle Nuclear Turbojet
 * Liquid Core Reactor Engine
