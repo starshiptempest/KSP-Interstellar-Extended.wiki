@@ -1,6 +1,6 @@
 **Nuclear engines** use nuclear reactors to heat propellant.
 
-## Fission Nuclear Engine Parts
+## Fission-Based Engine Parts
 
 * [NERVA](NERVA)
 * [CANDLE](CANDLE)
@@ -12,3 +12,17 @@
 * Closed Cycle Gas Core Engine
 * Nuclear Salt Water Rocket Engine
 * Damysus Interstellar Nuclear Salt Water Rocket Engine
+
+## Fusion-Based Engine Parts
+
+* Daedalus
+* Discovery
+* Rocinante
+* Aerospike Z-Pinch Fusion Engine
+* Antimatter Catalyzed Fusion Plasma Engine
+* Bussard Fusion Engine
+* KSPI-E Warpjet SURGE
+* Magneto Inertial Fusion Engine
+* VARIES Antimatter Catalyzed Fusion Drive
+* VISTA Fusion Engine
+* Z-Pinch Fusion Engine
