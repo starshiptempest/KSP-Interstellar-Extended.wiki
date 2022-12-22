@@ -1,0 +1,1 @@
+The **Aluminum Monopropellant Engine** is a [monopropellant](Monopropellant) version of the [Aluminum Hybrid Rocket Engine](Aluminum-Hybrid-Rocket-Engine), using [aluminum](Aluminum) nanoparticles mixed with [liquid oxygen](Liquid Oxygen).
