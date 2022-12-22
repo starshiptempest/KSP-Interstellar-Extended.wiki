@@ -19,7 +19,7 @@ This page is a comprehensive list of all of the parts that can be found in the I
 
 ### Deinonychus 1-D
 
-* Deinonychus 1-D
+* [Deinonychus 1-D](Deinonychus-1-D)
 
 ### Diatomic Metastable Hydrogen Engine
 
