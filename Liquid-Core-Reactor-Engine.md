@@ -1,0 +1,1 @@
+The reactor core of the **Liquid Core Reactor Engine** is hot enough that the nuclear fuel is in a liquid state and thus produces more heat and energy than the solid core of the [NERVA](NERVA). The higher temperatures translate to more thermal output and subsequently more transfer of heat to the [propellant](Propellant), which increases the performance.
