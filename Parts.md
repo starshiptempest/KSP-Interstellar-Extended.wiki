@@ -27,7 +27,7 @@ This page is a comprehensive list of all of the parts that can be found in the I
 
 ### HALBERD
 
-* HALBERD Engine
+* [HALBERD Engine](HALBERD-Engine)
 
 ### Metallic Hydrogen
 
