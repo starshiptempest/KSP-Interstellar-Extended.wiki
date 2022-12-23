@@ -1,0 +1,1 @@
+The **CANDLE** is an extremely small nuclear fission engine useful for light probes and other very small spacecraft. It includes a generator that provides [Electric Charge](Electric-Charge) to the craft it's attached to and works with many different [propellants](Propellants).
