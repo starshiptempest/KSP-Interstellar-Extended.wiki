@@ -1,0 +1,3 @@
+The **Dawn Ion Engine** uses [Electric Charge](Electric-Charge) to heat up a [propellant](Propellant), usually a noble gas. Dawn is the only ion/electric engine available in the base game and [Xenon Gas](Xenon-Gas) is the only propellant available for use with it. But the Interstellar Extended mod adds additional other potential propellants, such as [Argon Gas](Argon-Gas) and [Krypton Gas](Krypton-Gas).
+
+Like other ion/electric engines, Dawn offers very high specific impulse but low thrust, making for an especially efficient engine but one that requires long burn times to execute maneuvers.
